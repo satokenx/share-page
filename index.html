@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公開資料</title>
+<style>
+  :root {
+    --bg: #FFFFFF; --panel: #F2F7FE; --ink: #12223C; --ink-2: #3D4C63;
+    --muted: #7C8798; --accent: #1A5DB5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.7; padding: 56px 20px 80px;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 30px; font-weight: 800; margin: 0 0 8px; letter-spacing: .01em; }
+  .lead { color: var(--ink-2); margin: 0 0 40px; font-size: 15px; }
+  .rule { width: 72px; height: 5px; border-radius: 3px; background: var(--accent); margin: 0 0 32px; }
+  a.card {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--panel); border-radius: 14px; padding: 22px 24px;
+    box-shadow: inset 0 0 0 1px rgba(26,93,181,.10);
+    margin-bottom: 16px; transition: box-shadow .15s;
+  }
+  a.card:hover { box-shadow: inset 0 0 0 2px var(--accent); }
+  .k { display: block; font-size: 12px; letter-spacing: .08em; color: var(--muted); }
+  .t { display: block; margin-top: 6px; font-size: 20px; font-weight: 800; color: var(--accent); }
+  .d { display: block; margin-top: 8px; font-size: 14px; color: var(--ink-2); }
+  footer { margin-top: 48px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>公開資料</h1>
+  <div class="rule"></div>
+  <p class="lead">リンクを開くと、その場でスライドを見られます。矢印キーかスワイプでページを送ってください。</p>
+
+  <a class="card" href="ai-workshop-02/">
+    <span class="k">2027年1月22日（金）18:30〜20:30</span>
+    <span class="t">クラフト AI勉強会 第2回「経営者が、自分で作る。」</span>
+    <span class="d">当日投影用スライド 12枚。スマートフォンでも1枚ずつ送れます。</span>
+  </a>
+
+  <footer>satokenx</footer>
+</main>
+</body>
+</html>
