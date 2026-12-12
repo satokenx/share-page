@@ -2,9 +2,9 @@
 
 公開して共有するための資料置き場。GitHub Pages で配信している。
 
-- 一覧: https://satokenx.github.io/share-page/
+- 一覧: https://share-page.socialartwaen.com/ （GitHub Pages の素の URL: https://satokenx.github.io/share-page/）
 - 資料は1つにつき1フォルダ。`<フォルダ名>/index.html` を置くと
-  `https://satokenx.github.io/share-page/<フォルダ名>/` で開ける。
+  `https://share-page.socialartwaen.com/<フォルダ名>/` で開ける。
 - 資料を足したら、ルートの `index.html` にリンクのカードを1つ追加する。
 
 | フォルダ | 中身 |
